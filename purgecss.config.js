@@ -4,6 +4,6 @@ module.exports = {
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
   safelist: {
-    greedy: [/post-content/, /^topic-/, /^tree-/, /^graph-/, /^blog-/, /^view-/, /^pagefind/, /active$/, /open$/],
+    greedy: [/post-content/, /^topic-/, /^tree-/, /^graph-/, /^blog-/, /^view-/, /^repo-/, /^pagefind/, /active$/, /open$/],
   },
 };

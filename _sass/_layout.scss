@@ -34,13 +34,14 @@ body.sticky-bottom-footer {
 }
 
 body.page-blog .container,
-body.page-projects .container {
+body.page-projects .container,
+body.page-repositories .container {
   @media (min-width: 992px) {
     max-width: min(92vw, 1340px);
   }
 }
 
-body:not(.page-blog):not(.page-projects) .post {
+body:not(.page-blog):not(.page-projects):not(.page-repositories) .post {
   @media (min-width: 1200px) {
     max-width: min(60vw, 920px);
     margin-left: auto;
@@ -49,7 +50,7 @@ body:not(.page-blog):not(.page-projects) .post {
 }
 
 // Keep blog post body and about page readable on wide screens.
-// Blog list / topic-browse / graph / projects can use the full container width.
+// Blog list / topic-browse / graph / projects / repositories can use the full container width.
 .post .post-content,
 .post .post-header {
   max-width: 800px;
@@ -57,7 +58,8 @@ body:not(.page-blog):not(.page-projects) .post {
   margin-right: auto;
 }
 
-body.page-projects .post .post-header {
+body.page-projects .post .post-header,
+body.page-repositories .post .post-header {
   max-width: 100%;
 }
 

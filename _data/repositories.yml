@@ -1,12 +1,14 @@
 profile:
   username: marsggbo
-  name: marsggbo
+  name: Xin He (marsggbo)
   url: https://github.com/marsggbo
   avatar: https://avatars.githubusercontent.com/u/13477956?v=4
-  bio: Open-source work around AutoML, LLM systems, and research engineering.
-  location: HUST -> HKBU -> NUS -> A*STAR
+  bio: Building efficient LLM inference systems, AutoML & NAS frameworks, and developer publishing workflows.
+  location: HUST → HKBU → NUS → A*STAR → Baidu Singapore
   website: https://marsggbo.github.io/
-  public_repos: 62
+  public_repos: 67
+  total_stars: "840+"
+  total_forks: "340+"
   followers: 156
   following: 32
 
@@ -14,63 +16,68 @@ featured_repos:
   - name: markdown2anything
     full_name: marsggbo/markdown2anything
     url: https://github.com/marsggbo/markdown2anything
-    kind: VS Code Extension
-    summary: Write Markdown once, publish everywhere — one-click export to WeChat / Zhihu / Xiaohongshu / Twitter threads / PPT with LaTeX, 14 themes, and AI copywriting.
+    external_url: https://marsggbo.github.io/markdown2anything/
+    external_label: Web App
+    group: tools
+    kind: VS Code & Desktop
+    summary: Write Markdown once, publish everywhere — one-click export to WeChat, Zhihu, CNBlogs, Xiaohongshu, Twitter/X threads, theme-consistent PDF, and PPT.
     language: JavaScript
-    stars: 4
-    forks: 0
-    updated_at: 2026-08-12
-    license: MIT License
-    topics: [Markdown, Publishing, VS Code]
+    stars: 10
+    forks: 2
+    updated_at: 2026-11-29
+    license: MIT
+    topics: [Markdown, VS Code, Publishing, PDF]
 
-  - name: MyPaperTrend
-    full_name: marsggbo/MyPaperTrend
-    url: https://github.com/marsggbo/MyPaperTrend
-    kind: Chrome Extension
-    summary: Zero-config, local-first extension that tracks Google Scholar citations over time and overlays the trend chart right on the Scholar profile page.
-    language: JavaScript
-    stars: 2
-    forks: 0
-    updated_at: 2026-07-19
-    license: MIT License
-    topics: [Google Scholar, Citations, Research]
-
-  - name: BatteryGate
-    full_name: marsggbo/BatteryGate
-    url: https://github.com/marsggbo/BatteryGate
-    kind: macOS App
-    summary: Menu-bar app that pauses charging at an upper threshold and resumes at a lower one, talking to the SMC directly — pluggable backends, zero telemetry.
-    language: Objective-C
-    stars: 0
-    forks: 0
-    updated_at: 2026-08-15
-    license: MIT License
-    topics: [macOS, Battery, SMC]
+  - name: deeplearning.ai_JupyterNotebooks
+    full_name: marsggbo/deeplearning.ai_JupyterNotebooks
+    url: https://github.com/marsggbo/deeplearning.ai_JupyterNotebooks
+    group: notes
+    kind: Tutorials
+    summary: Complete annotated Jupyter Notebooks, derivations, and programming assignments for Andrew Ng's DeepLearning.AI Specialization.
+    language: Jupyter
+    stars: 597
+    forks: 312
+    updated_at: 2020-11-08
+    topics: [Deep Learning, Jupyter, Tutorials]
 
   - name: torchline
     full_name: marsggbo/torchline
     url: https://github.com/marsggbo/torchline
+    group: automl
     kind: Framework
-    summary: Lightweight PyTorch training pipeline with pragmatic defaults for experiments, demos, and small production loops.
+    summary: Clean, config-driven PyTorch training template and pipeline built on PyTorch Lightning with sensible defaults for rapid experimentation.
     language: Python
     stars: 69
     forks: 2
-    updated_at: 2026-03-27
-    license: MIT License
-    topics: [PyTorch, Lightning, Pipeline]
+    updated_at: 2025-03-21
+    license: MIT
+    topics: [PyTorch, Lightning, Training]
+
+  - name: machine_learning_basics_notes
+    full_name: marsggbo/machine_learning_basics_notes
+    url: https://github.com/marsggbo/machine_learning_basics_notes
+    group: notes
+    kind: Study Notes
+    summary: Structured whiteboard-style mathematical derivations covering classical machine learning, probabilistic graphical models, and optimization.
+    language: Markdown
+    stars: 32
+    forks: 8
+    updated_at: 2026-01-15
+    topics: [Machine Learning, Math, Notes]
 
   - name: hyperbox
     full_name: marsggbo/hyperbox
     url: https://github.com/marsggbo/hyperbox
     external_url: https://hyperbox-doc.readthedocs.io/en/latest/
     external_label: Docs
-    kind: AutoML
-    summary: Modular AutoML toolbox covering NAS, HPO, and augmentation search with a cleaner engineering interface.
+    group: automl
+    kind: AutoML Toolbox
+    summary: Modular AutoML framework on PyTorch Lightning unifying Neural Architecture Search (NAS), HPO, and Auto Data Augmentation with 15+ search spaces.
     language: Python
-    stars: 27
+    stars: 28
     forks: 4
     updated_at: 2026-05-27
-    license: MIT License
+    license: MIT
     topics: [AutoML, NAS, HPO]
 
   - name: NAS-LID
@@ -78,118 +85,192 @@ featured_repos:
     url: https://github.com/marsggbo/NAS-LID
     external_url: https://arxiv.org/abs/2211.12759
     external_label: Paper
-    kind: Paper Code
-    summary: AAAI 2023 codebase for efficient neural architecture search using local intrinsic dimension to partition search spaces.
+    group: automl
+    kind: AAAI 2023
+    summary: Official code for NAS-LID (AAAI 2023, CCF-A) — characterizes subnet geometry via Local Intrinsic Dimension for low-memory supernet partitioning.
     language: Python
     stars: 17
     forks: 0
     updated_at: 2025-10-29
-    topics: [NAS, AAAI, Search]
+    topics: [NAS, AAAI, Supernet]
+
+  - name: automl_a_survey_of_state_of_the_art
+    full_name: marsggbo/automl_a_survey_of_state_of_the_art
+    url: https://github.com/marsggbo/automl_a_survey_of_state_of_the_art
+    external_url: https://marsggbo.github.io/automl_a_survey_of_state_of_the_art/
+    external_label: Index
+    group: automl
+    kind: KBS Survey
+    summary: 'Curated literature index and taxonomy for "AutoML: A Survey of the State-of-the-Art" (Knowledge-Based Systems, 2,700+ citations).'
+    language: Python
+    stars: 14
+    forks: 7
+    updated_at: 2025-03-02
+    topics: [AutoML, Survey, Taxonomy]
 
   - name: EAGAN
     full_name: marsggbo/EAGAN
     url: https://github.com/marsggbo/EAGAN
-    kind: GAN Search
-    summary: ECCV 2022 two-stage evolutionary architecture search framework for discovering efficient GAN architectures.
-    language: Jupyter Notebook
-    stars: 12
+    external_url: https://arxiv.org/abs/2111.15097
+    external_label: Paper
+    group: automl
+    kind: ECCV 2022
+    summary: Decoupled two-stage evolutionary architecture search framework for discovering stable, high-fidelity Generative Adversarial Networks.
+    language: Jupyter
+    stars: 13
     forks: 2
     updated_at: 2025-04-13
-    license: MIT License
-    topics: [ECCV, GAN, Evolution]
+    license: MIT
+    topics: [ECCV, GAN, Evolutionary NAS]
 
   - name: CovidNet3D
     full_name: marsggbo/CovidNet3D
     url: https://github.com/marsggbo/CovidNet3D
-    kind: Medical AI
-    summary: AAAI 2021 project on automated design and benchmarking of 3D deep learning models for COVID-19 CT detection.
+    external_url: https://ojs.aaai.org/index.php/AAAI/article/view/16614
+    external_label: Paper
+    group: automl
+    kind: AAAI 2021
+    summary: Automated 3D neural architecture design and volumetric CT deep learning benchmark for clinical COVID-19 detection (AAAI 2021, CCF-A).
     language: Python
     stars: 13
     forks: 5
     updated_at: 2025-08-30
-    license: MIT License
-    topics: [AAAI, 3D CT, Medical]
+    license: MIT
+    topics: [AAAI, 3D CNN, Medical AI]
+
+  - name: easy-kvcache
+    full_name: marsggbo/easy-kvcache
+    url: https://github.com/marsggbo/easy-kvcache
+    group: llm
+    kind: LLM Inference
+    summary: Clean, minimal reproductions of modern LLM KV-Cache compression, eviction, and position-independent caching algorithms (e.g., EPIC / LegoLink).
+    language: Python
+    stars: 8
+    forks: 1
+    updated_at: 2026-05-10
+    topics: [LLM, KV Cache, Inference]
+
+  - name: AutoMLDemos
+    full_name: marsggbo/AutoMLDemos
+    url: https://github.com/marsggbo/AutoMLDemos
+    external_url: https://item.jd.com/15384990.html
+    external_label: Book
+    group: automl
+    kind: Textbook Code
+    summary: 'Official runnable tutorials and companion demos for the textbook "Hands-On AutoML: From NAS to LLM Optimization in Practice" (China Machine Press, 2026).'
+    language: Jupyter
+    stars: 5
+    forks: 2
+    updated_at: 2026-05-23
+    topics: [Book, AutoML, LLM Optimization]
+
+  - name: MyPaperTrend
+    full_name: marsggbo/MyPaperTrend
+    url: https://github.com/marsggbo/MyPaperTrend
+    group: tools
+    kind: Chrome Extension
+    summary: Privacy-first, zero-config Chrome extension that tracks Google Scholar citations over time and overlays interactive trend charts on profile pages.
+    language: JavaScript
+    stars: 2
+    forks: 0
+    updated_at: 2026-11-26
+    license: MIT
+    topics: [Google Scholar, Citations, Chrome]
 
 lab_repos:
+  - name: expertflow
+    full_name: marsggbo/expertflow
+    url: https://github.com/marsggbo/expertflow
+    external_url: https://arxiv.org/abs/2410.17954
+    external_label: Paper
+    group: llm
+    kind: DAC 2026
+    summary: Sparse Mixture-of-Experts (MoE) inference engine jointly optimizing predictive expert prefetching and token scheduling.
+    language: Python
+    stars: 0
+    forks: 0
+    updated_at: 2026-07-24
+    topics: [MoE, LLM Serving, DAC]
+
   - name: MICCAI2022-EMARS
     full_name: marsggbo/MICCAI2022-EMARS
     url: https://github.com/marsggbo/MICCAI2022-EMARS
-    kind: Paper Code
-    summary: Evolutionary multi-objective architecture search applied to COVID-19 3D CT classification.
+    external_url: https://doi.org/10.1007/978-3-031-16431-6_53
+    external_label: Paper
+    group: automl
+    kind: MICCAI 2022
+    summary: Evolutionary multi-objective neural architecture search balancing diagnostic accuracy and 3D volumetric FLOPs on chest CT scans.
     language: Python
     stars: 6
     forks: 1
     updated_at: 2023-11-01
-    license: MIT License
-    topics: [MICCAI, Evolution, Medical]
+    license: MIT
+    topics: [MICCAI, Multi-Objective, 3D CT]
 
-  - name: machine_learning_basics_notes
-    full_name: marsggbo/machine_learning_basics_notes
-    url: https://github.com/marsggbo/machine_learning_basics_notes
-    kind: Notes
-    summary: Machine learning whiteboard-style derivation notes, accumulated as a reusable study and teaching repository.
-    language: Notes
-    stars: 32
-    forks: 8
-    updated_at: 2026-01-15
-    topics: [Notes, ML Basics, Chinese]
+  - name: markdown2rednote
+    full_name: marsggbo/markdown2rednote
+    url: https://github.com/marsggbo/markdown2rednote
+    group: tools
+    kind: Creator Tool
+    summary: Standalone utility for converting Markdown articles with LaTeX formulas and code blocks into paginated Xiaohongshu visual cards.
+    language: JavaScript
+    stars: 8
+    forks: 2
+    updated_at: 2025-11-03
+    topics: [Markdown, Xiaohongshu, Cards]
 
-  - name: script_identification
-    full_name: marsggbo/script_identification
-    url: https://github.com/marsggbo/script_identification
-    kind: CV
-    summary: CNN-based script identification project for multilingual character recognition with transfer-learning experiments.
+  - name: zhihu_markdown_converter
+    full_name: marsggbo/zhihu_markdown_converter
+    url: https://github.com/marsggbo/zhihu_markdown_converter
+    group: tools
+    kind: CLI Utility
+    summary: Converts inline and display LaTeX mathematical formulas in Markdown documents into Zhihu-compatible equation image tags.
     language: Python
+    stars: 5
+    forks: 1
+    updated_at: 2021-03-02
+    topics: [Zhihu, LaTeX, Markdown]
+
+  - name: BatteryGate
+    full_name: marsggbo/BatteryGate
+    url: https://github.com/marsggbo/BatteryGate
+    group: tools
+    kind: macOS App
+    summary: Native macOS menu-bar utility that talks directly to Apple SMC keys to enforce upper and lower battery charge thresholds with zero telemetry.
+    language: Objective-C
     stars: 1
     forks: 0
-    updated_at: 2021-03-02
-    topics: [CNN, Transfer Learning, OCR]
+    updated_at: 2026-08-15
+    license: MIT
+    topics: [macOS, Battery, SMC]
 
-  - name: MarsMail
-    full_name: marsggbo/MarsMail
-    url: https://github.com/marsggbo/MarsMail
-    external_url: http://marsggbo.github.io/MarsMail
-    external_label: Demo
-    kind: Toy App
-    summary: Early side project exploring product flow and mail-style interaction design as a lightweight web app.
-    language: Python
+  - name: citation-tracker
+    full_name: marsggbo/citation-tracker
+    url: https://github.com/marsggbo/citation-tracker
+    external_url: https://marsggbo.github.io/citation-tracker/
+    external_label: Dashboard
+    group: tools
+    kind: Analytics
+    summary: Automated GitHub Actions pipeline and interactive web dashboard for tracking daily Google Scholar citation growth across papers.
+    language: HTML
     stars: 1
     forks: 1
-    updated_at: 2018-11-12
-
-  - name: LabelImg
-    full_name: marsggbo/LabelImg
-    url: https://github.com/marsggbo/LabelImg
-    kind: Tool
-    summary: Flask-based image labeling utility from an earlier period of building quick CV annotation helpers.
-    language: HTML
-    stars: 0
-    forks: 0
-    updated_at: 2020-05-06
-    license: MIT License
-
-  - name: 2048
-    full_name: marsggbo/2048
-    url: https://github.com/marsggbo/2048
-    kind: Toy App
-    summary: A compact 2048 implementation from the early days, kept here as a small nostalgia piece.
-    language: JavaScript
-    stars: 0
-    forks: 0
-    updated_at: 2016-03-11
+    updated_at: 2026-11-26
+    topics: [Scholar, GitHub Actions, Dashboard]
 
 github_users:
   - marsggbo
 
 github_repos:
-  - marsggbo/hyperbox
+  - marsggbo/markdown2anything
+  - marsggbo/deeplearning.ai_JupyterNotebooks
   - marsggbo/torchline
+  - marsggbo/machine_learning_basics_notes
+  - marsggbo/hyperbox
+  - marsggbo/NAS-LID
+  - marsggbo/automl_a_survey_of_state_of_the_art
   - marsggbo/EAGAN
   - marsggbo/CovidNet3D
-  - marsggbo/MICCAI2022-EMARS
-  - marsggbo/NAS-LID
-  - marsggbo/machine_learning_basics_notes
-  - marsggbo/LabelImg
-  - marsggbo/MarsMail
-  - marsggbo/script_identification
-  - marsggbo/2048
+  - marsggbo/easy-kvcache
+  - marsggbo/AutoMLDemos
+  - marsggbo/MyPaperTrend
