@@ -16,15 +16,15 @@ github_stars: marsggbo/MyPaperTrend
 
 **GitHub:** [marsggbo/MyPaperTrend](https://github.com/marsggbo/MyPaperTrend)
 
-Google Scholar shows your citation count, but not *how it evolves*. Server-side scrapers get CAPTCHA'd fast — MyPaperTrend instead runs a **content script that reads the page you already opened** in your own logged-in session, making no extra network request, so there is nothing for anti-bot systems to detect.
+Google Scholar shows your citation count, but not _how it evolves_. Server-side scrapers get CAPTCHA'd fast — MyPaperTrend instead runs a **content script that reads the page you already opened** in your own logged-in session, making no extra network request, so there is nothing for anti-bot systems to detect.
 
 ### Highlights
 
 - 📈 **Trend panel on any Scholar profile** — total-citations chart with hover crosshair (date · total · daily new), styled to match Scholar
 - 🔍 **Per-paper history** — a 📈 icon under each paper expands its own citation trend inline
-- 👥 **Follow any scholar** — flip the *Track* switch on a profile; each scholar is stored separately, nothing is recorded until you opt in
+- 👥 **Follow any scholar** — flip the _Track_ switch on a profile; each scholar is stored separately, nothing is recorded until you opt in
 - ⏰ **Daily auto-update** — refreshes all tracked scholars in a hidden tab, no API key needed
-- ☁️ **Optional cloud sync** — sign in with GitHub or Google Drive to sync one JSON file per scholar to *your own* account
+- ☁️ **Optional cloud sync** — sign in with GitHub or Google Drive to sync one JSON file per scholar to _your own_ account
 - 🗂 **Full dashboard** — stat cards, all-time trend, milestones, per-paper charts, search/sort, NEW badges, profile switcher
 - 🌐 **English & 中文** interface
 

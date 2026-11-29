@@ -31,12 +31,14 @@ This project addresses two core challenges in large-scale LLM deployment:
 **1. Inference Efficiency**
 
 Algorithm-system co-design to reduce inference latency and memory footprint, focusing on:
+
 - Sparse Mixture-of-Experts (MoE) routing and expert caching
 - Token scheduling and batch management at cluster scale
 
 **2. Intellectual Property Protection**
 
 Designing fingerprinting and attribution mechanisms so that model ownership can be verified even after fine-tuning or distillation:
+
 - Routing-based model fingerprinting
 - IP attribution in model merging and deployment pipelines
 
@@ -71,12 +73,14 @@ Centre for Frontier AI Research (CFAR)
 **1. 推理效率**
 
 通过算法与系统协同设计降低推理延迟和显存开销，重点方向：
+
 - 稀疏混合专家（MoE）路由优化与专家缓存
 - 集群级别的 Token 调度与批处理管理
 
 **2. 知识产权保护**
 
 设计模型指纹与归属认证机制，使模型所有权在微调或蒸馏后仍可被验证：
+
 - 基于路由路径的模型指纹嵌入
 - 模型合并与部署流水线中的 IP 归属认证
 

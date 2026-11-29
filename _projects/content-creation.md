@@ -17,12 +17,12 @@ Since my PhD, I've been writing Chinese tech articles — translating the math, 
 
 ### Platforms & Stats
 
-| Platform | Handle | Followers | Focus |
-|---|---|---|---|
-| **Zhihu** | [marsggbo](https://www.zhihu.com/people/hexin_marsggbo) | 15,000+ | In-depth tech articles |
-| **WeChat Official** | AutoML 机器学习 | 7,000+ | AutoML / LLM tutorial series |
-| **Xiaohongshu** | [marsggbo](https://www.xiaohongshu.com/user/profile/5e32f5640000000001009d1d) | 600+ | Research life & tips |
-| **Cnblogs** | [marsggbo](https://www.cnblogs.com/marsggbo) | Site rank Top 700 | Early tech notes |
+| Platform            | Handle                                                                        | Followers         | Focus                        |
+| ------------------- | ----------------------------------------------------------------------------- | ----------------- | ---------------------------- |
+| **Zhihu**           | [marsggbo](https://www.zhihu.com/people/hexin_marsggbo)                       | 15,000+           | In-depth tech articles       |
+| **WeChat Official** | AutoML 机器学习                                                               | 7,000+            | AutoML / LLM tutorial series |
+| **Xiaohongshu**     | [marsggbo](https://www.xiaohongshu.com/user/profile/5e32f5640000000001009d1d) | 600+              | Research life & tips         |
+| **Cnblogs**         | [marsggbo](https://www.cnblogs.com/marsggbo)                                  | Site rank Top 700 | Early tech notes             |
 
 ### Selected Posts
 
@@ -47,12 +47,12 @@ China Machine Press, June 2026
 
 ### 平台 & 数据
 
-| 平台 | 账号 | 粉丝 | 内容方向 |
-|---|---|---|---|
-| **知乎** | [marsggbo](https://www.zhihu.com/people/hexin_marsggbo) | 15,000+ | 深度技术长文 |
-| **微信公众号** | AutoML 机器学习 | 7,000+ | AutoML / LLM 系列教程 |
-| **小红书** | [marsggbo](https://www.xiaohongshu.com/user/profile/5e32f5640000000001009d1d) | 600+ | 科研生活 |
-| **博客园** | [marsggbo](https://www.cnblogs.com/marsggbo) | 全站排名 Top 700 | 早期技术笔记 |
+| 平台           | 账号                                                                          | 粉丝             | 内容方向              |
+| -------------- | ----------------------------------------------------------------------------- | ---------------- | --------------------- |
+| **知乎**       | [marsggbo](https://www.zhihu.com/people/hexin_marsggbo)                       | 15,000+          | 深度技术长文          |
+| **微信公众号** | AutoML 机器学习                                                               | 7,000+           | AutoML / LLM 系列教程 |
+| **小红书**     | [marsggbo](https://www.xiaohongshu.com/user/profile/5e32f5640000000001009d1d) | 600+             | 科研生活              |
+| **博客园**     | [marsggbo](https://www.cnblogs.com/marsggbo)                                  | 全站排名 Top 700 | 早期技术笔记          |
 
 ### 代表内容
 

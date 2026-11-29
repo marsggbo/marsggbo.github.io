@@ -70,14 +70,6 @@ book_banner:
 <div class="tool-pills">
   <a class="tool-pill" href="https://github.com/marsggbo/markdown2anything">
     <b>markdown2anything <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>VS Code 插件 · Markdown 一键发公众号 / 知乎 / 小红书 / PPT</span>
-  </a>
-  <a class="tool-pill" href="https://github.com/marsggbo/MyPaperTrend">
-    <b>MyPaperTrend <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>Chrome 插件 · Google Scholar 引用趋势追踪</span>
-  </a>
-  <a class="tool-pill" href="https://github.com/marsggbo/BatteryGate">
-    <b>BatteryGate <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>macOS 应用 · 菜单栏充电阈值控制</span>
+    <span>VS Code 与桌面端 · Markdown 一键发布公众号 / 知乎 / 博客园 / 小红书 / PDF / PPT</span>
   </a>
 </div>

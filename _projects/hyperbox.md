@@ -4,11 +4,12 @@ title: "Hyperbox | Open-Source AutoML Toolbox"
 description: >
   A clean and scalable AutoML framework built on PyTorch + PyTorch Lightning.
   Supports NAS, HPO, and Auto Data Augmentation with a unified, modular API.
-importance: 2
-category: fun
+importance: 3
+category: papers
 img: assets/img/project_preview/hyperbox.png
 github: https://github.com/marsggbo/hyperbox
 github_stars: marsggbo/hyperbox
+website: https://hyperbox-doc.readthedocs.io/en/latest/
 ---
 
 ## English
@@ -25,11 +26,11 @@ Hyperbox is an open-source AutoML framework I developed during my PhD, built on 
 
 Three types of searchable modules cover the vast majority of NAS search spaces:
 
-| Module | Purpose |
-|---|---|
-| `OperationSpace` | Select one operation from a candidate list (e.g. conv 3×3 vs 5×5 vs 7×7) |
-| `InputSpace` | Select which previous layer outputs to use as skip connections |
-| `ValueSpace` | Search fine-grained parameters (kernel size, channel width, etc.) inside a single op |
+| Module           | Purpose                                                                              |
+| ---------------- | ------------------------------------------------------------------------------------ |
+| `OperationSpace` | Select one operation from a candidate list (e.g. conv 3×3 vs 5×5 vs 7×7)             |
+| `InputSpace`     | Select which previous layer outputs to use as skip connections                       |
+| `ValueSpace`     | Search fine-grained parameters (kernel size, channel width, etc.) inside a single op |
 
 ```python
 from hyperbox.mutables.spaces import OperationSpace, InputSpace, ValueSpace
@@ -45,16 +46,16 @@ conv = Conv2d(3, cout, ks, stride=1, padding=2, bias=False)
 
 Plug-and-play search algorithms that work with any `mutables`-based search space:
 
-| Algorithm | File |
-|---|---|
-| Random Search | `random_mutator.py` |
-| DARTS (gradient-based) | `darts_mutator.py` |
-| ENAS (RL-based) | `enas_mutator.py` |
-| Evolution | `evolution_mutator.py` |
-| FairNAS | `fairnas_mutator.py` |
-| Few-shot NAS | `fewshot_mutator.py` |
-| ProxylessNAS | `proxyless_mutator.py` |
-| RepNAS | `repnas_mutator.py` |
+| Algorithm              | File                   |
+| ---------------------- | ---------------------- |
+| Random Search          | `random_mutator.py`    |
+| DARTS (gradient-based) | `darts_mutator.py`     |
+| ENAS (RL-based)        | `enas_mutator.py`      |
+| Evolution              | `evolution_mutator.py` |
+| FairNAS                | `fairnas_mutator.py`   |
+| Few-shot NAS           | `fewshot_mutator.py`   |
+| ProxylessNAS           | `proxyless_mutator.py` |
+| RepNAS                 | `repnas_mutator.py`    |
 
 ```python
 from hyperbox.mutator import RandomMutator
@@ -79,10 +80,10 @@ Implementations of 15+ published NAS search spaces, including:
 
 Hyperbox is the experimental backbone of several published papers:
 
-| Paper | Venue | Description |
-|---|---|---|
-| [NAS-LID](https://arxiv.org/abs/2211.12759) | AAAI 2023 | NAS via local intrinsic dimension |
-| [EMARS](https://dl.acm.org/doi/abs/10.1007/978-3-031-16431-6_53) | MICCAI 2022 | Multi-objective evolutionary NAS for medical imaging |
+| Paper                                                               | Venue           | Description                                          |
+| ------------------------------------------------------------------- | --------------- | ---------------------------------------------------- |
+| [NAS-LID](https://arxiv.org/abs/2211.12759)                         | AAAI 2023       | NAS via local intrinsic dimension                    |
+| [EMARS](https://dl.acm.org/doi/abs/10.1007/978-3-031-16431-6_53)    | MICCAI 2022     | Multi-objective evolutionary NAS for medical imaging |
 | [MedPipe](https://github.com/marsggbo/hyperbox_app/tree/medmnistv1) | IEEE MedAI 2023 | Joint search of augmentation policy and architecture |
 
 ---
@@ -112,11 +113,11 @@ Hyperbox 是我在读博期间开发的开源 AutoML 框架，基于 PyTorch 和
 
 三种可搜索模块基本覆盖了现有 NAS 搜索空间的所有主流设计：
 
-| 模块 | 用途 |
-|---|---|
-| `OperationSpace` | 从候选操作列表中选一个（如 3×3 / 5×5 / 7×7 卷积） |
-| `InputSpace` | 从前面若干层输出中选一个或多个作为当前层输入（跳跃连接） |
-| `ValueSpace` | 在单个操作内部搜索细粒度参数（卷积核大小、通道数等） |
+| 模块             | 用途                                                     |
+| ---------------- | -------------------------------------------------------- |
+| `OperationSpace` | 从候选操作列表中选一个（如 3×3 / 5×5 / 7×7 卷积）        |
+| `InputSpace`     | 从前面若干层输出中选一个或多个作为当前层输入（跳跃连接） |
+| `ValueSpace`     | 在单个操作内部搜索细粒度参数（卷积核大小、通道数等）     |
 
 每个模块都有 `key` 和 `mask` 两个关键参数：`key` 是唯一标识符，`mask` 指定当前选择（`None` 表示待搜索）。
 
@@ -132,8 +133,8 @@ Mutator 与搜索空间完全解耦，可以自由替换搜索算法而无需改
 
 ### 应用论文
 
-| 论文 | 会议 | 说明 |
-|---|---|---|
-| [NAS-LID](https://arxiv.org/abs/2211.12759) | AAAI 2023 | 基于局部本征维度的神经架构搜索 |
-| [EMARS](https://dl.acm.org/doi/abs/10.1007/978-3-031-16431-6_53) | MICCAI 2022 | 多目标进化 NAS 用于医疗图像分类 |
-| [MedPipe](https://github.com/marsggbo/hyperbox_app/tree/medmnistv1) | IEEE MedAI 2023 | 联合搜索数据增强策略与网络结构 |
+| 论文                                                                | 会议            | 说明                            |
+| ------------------------------------------------------------------- | --------------- | ------------------------------- |
+| [NAS-LID](https://arxiv.org/abs/2211.12759)                         | AAAI 2023       | 基于局部本征维度的神经架构搜索  |
+| [EMARS](https://dl.acm.org/doi/abs/10.1007/978-3-031-16431-6_53)    | MICCAI 2022     | 多目标进化 NAS 用于医疗图像分类 |
+| [MedPipe](https://github.com/marsggbo/hyperbox_app/tree/medmnistv1) | IEEE MedAI 2023 | 联合搜索数据增强策略与网络结构  |

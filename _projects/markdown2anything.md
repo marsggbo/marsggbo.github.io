@@ -2,9 +2,9 @@
 layout: page
 title: "markdown2anything | Write Once, Publish Everywhere"
 description: >
-  A VS Code extension that turns Markdown into platform-ready content for
-  WeChat, Zhihu, Xiaohongshu, Twitter/X threads, PPT, and Word — with LaTeX math,
-  14 themes, live preview, and AI copywriting.
+  A VS Code & desktop extension that turns Markdown into platform-ready content for
+  WeChat, Zhihu, CNBlogs, Xiaohongshu, Twitter/X threads, PDF, PPT, and Word — with
+  LaTeX math, 14 themes, live preview, and AI copywriting.
 importance: 1
 category: tools
 img: assets/img/project_preview/markdown2anything.png
@@ -22,14 +22,14 @@ I built it for my own writing workflow — it powers the publishing pipeline beh
 
 ### Highlights
 
-| Feature | What it does |
-|---|---|
+| Feature                    | What it does                                                                                                                      |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | 🟢 WeChat Official Account | One-click copy of inline-styled HTML — layout, code highlighting, and LaTeX formulas all preserved; optional API upload to drafts |
-| 🔵 Zhihu | Auto-opens the Zhihu editor with title, body, code, and formulas filled in |
-| 📱 Xiaohongshu | HTML or phone-adaptive (1080×1440) long-image export, plus AI-generated title, body, and tags |
-| 🐦 Twitter (X) | AI splits long posts into a thread under 280 chars, attaching images in order |
-| 📊 PPT / Word | Slidev / Marp / Pandoc export — editable PPTX and DOCX with formulas converted to OMML |
-| 🤖 AI copywriting | Works with any OpenAI-compatible API (DeepSeek, SiliconFlow, OpenRouter, Groq, Ollama…) |
+| 🔵 Zhihu                   | Auto-opens the Zhihu editor with title, body, code, and formulas filled in                                                        |
+| 📱 Xiaohongshu             | HTML or phone-adaptive (1080×1440) long-image export, plus AI-generated title, body, and tags                                     |
+| 🐦 Twitter (X)             | AI splits long posts into a thread under 280 chars, attaching images in order                                                     |
+| 📊 PPT / Word              | Slidev / Marp / Pandoc export — editable PPTX and DOCX with formulas converted to OMML                                            |
+| 🤖 AI copywriting          | Works with any OpenAI-compatible API (DeepSeek, SiliconFlow, OpenRouter, Groq, Ollama…)                                           |
 
 ### Themes & Preview
 
@@ -51,14 +51,14 @@ API keys go into VS Code SecretStorage (system keychain), cookies stay local, an
 
 ### 核心功能
 
-| 功能 | 说明 |
-|---|---|
-| 🟢 微信公众号 | 一键复制带内联样式的 HTML，排版、代码高亮、LaTeX 公式全部保留；支持 API 上传草稿箱 |
-| 🔵 知乎 | 自动打开知乎编辑器，标题 + 正文 + 代码 + 公式一次填好 |
-| 📱 小红书 | HTML 截图或手机自适应（1080×1440）长图导出，AI 自动生成标题、正文、标签 |
-| 🐦 Twitter (X) | AI 把长文拆成 280 字以内的串推，配图按顺序自动挂载 |
-| 📊 PPT / Word | Slidev / Marp / Pandoc 导出，生成真正可编辑的 PPTX / DOCX，公式转 OMML |
-| 🤖 AI 文案 | 兼容任意 OpenAI 接口（DeepSeek、硅基流动、OpenRouter、Groq、本地 Ollama…） |
+| 功能           | 说明                                                                               |
+| -------------- | ---------------------------------------------------------------------------------- |
+| 🟢 微信公众号  | 一键复制带内联样式的 HTML，排版、代码高亮、LaTeX 公式全部保留；支持 API 上传草稿箱 |
+| 🔵 知乎        | 自动打开知乎编辑器，标题 + 正文 + 代码 + 公式一次填好                              |
+| 📱 小红书      | HTML 截图或手机自适应（1080×1440）长图导出，AI 自动生成标题、正文、标签            |
+| 🐦 Twitter (X) | AI 把长文拆成 280 字以内的串推，配图按顺序自动挂载                                 |
+| 📊 PPT / Word  | Slidev / Marp / Pandoc 导出，生成真正可编辑的 PPTX / DOCX，公式转 OMML             |
+| 🤖 AI 文案     | 兼容任意 OpenAI 接口（DeepSeek、硅基流动、OpenRouter、Groq、本地 Ollama…）         |
 
 ### 主题与预览
 

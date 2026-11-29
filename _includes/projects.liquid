@@ -6,41 +6,39 @@
     {% assign project_serial = include.serial %}
   {% endif %}
   <article class="card hoverable project-card" data-category="{{ project.category }}">
-    <span class="project-card-corner project-card-corner-top">
-      <span class="project-card-corner-rank">{{ include.category_code }}{{ project_serial }}</span>
-      <span class="project-card-corner-suit">{{ include.category_code }}</span>
-    </span>
-
-    <span class="project-card-corner project-card-corner-bottom" aria-hidden="true">
-      <span class="project-card-corner-rank">{{ include.category_code }}{{ project_serial }}</span>
-      <span class="project-card-corner-suit">{{ include.category_code }}</span>
-    </span>
-
     <a class="project-card-main-link" href="{{ project_url | strip }}">
       <div class="project-card-frame">
         <div class="project-card-header">
-          {% if project.category %}
-            <span class="project-category-tag">{{ project.category | upcase }}</span>
-          {% endif %}
-          {% if project.github %}
-            <span class="project-card-chip project-card-chip-plain">OPEN SOURCE</span>
-          {% endif %}
+          <div class="project-card-badges">
+            {% if project.category %}
+              <span class="project-category-tag">{{ project.category | upcase }}</span>
+            {% endif %}
+            {% if project.github %}
+              <span class="project-card-chip project-card-chip-plain">OPEN SOURCE</span>
+            {% endif %}
+          </div>
+          <span class="project-card-serial">
+            {{- include.category_code -}}
+            {{- project_serial -}}
+          </span>
         </div>
 
         <div class="project-card-body">
-          <div class="project-card-mark" aria-hidden="true">
-            <span class="project-card-mark-glyph">{{ include.category_code }}</span>
-          </div>
-
           {% if project.img %}
-            {%
-              include figure.liquid
-              loading="eager"
-              path=project.img
-              sizes="280px"
-              alt="project thumbnail"
-              class="project-card-img"
-            %}
+            <div class="project-card-media">
+              {%
+                include figure.liquid
+                loading="eager"
+                path=project.img
+                sizes="(min-width: 992px) 400px, (min-width: 640px) 48vw, 92vw"
+                alt=project.title
+                class="project-card-img"
+              %}
+            </div>
+          {% else %}
+            <div class="project-card-mark" aria-hidden="true">
+              <span class="project-card-mark-glyph">{{ include.category_code }}</span>
+            </div>
           {% endif %}
 
           <h2 class="card-title">{{ project.title }}</h2>
@@ -49,12 +47,37 @@
       </div>
     </a>
 
-    {% if project.github or project.github_stars %}
+    {% if project.github or project.paper or project.website or project.github_stars %}
       <div class="project-card-footer">
         {% if project.github %}
-          <a class="project-card-chip" href="{{ project.github }}" data-toggle="tooltip" title="Code Repository">
+          <a
+            class="project-card-chip"
+            href="{{ project.github }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-toggle="tooltip"
+            title="Code Repository"
+          >
             <i class="fa-brands fa-github gh-icon"></i>
-            <span>Repository</span>
+            <span>Repo</span>
+          </a>
+        {% endif %}
+        {% if project.paper %}
+          <a class="project-card-chip" href="{{ project.paper }}" target="_blank" rel="noopener noreferrer" data-toggle="tooltip" title="Paper">
+            <i class="fa-regular fa-file-lines"></i>
+            <span>Paper</span>
+          </a>
+        {% elsif project.website %}
+          <a
+            class="project-card-chip"
+            href="{{ project.website }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-toggle="tooltip"
+            title="Website / Book"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>Link</span>
           </a>
         {% endif %}
         {% if project.github_stars %}

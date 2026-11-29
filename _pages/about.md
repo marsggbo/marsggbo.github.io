@@ -70,14 +70,6 @@ My research focuses on making large-scale AI models efficient, deployable, and t
 <div class="tool-pills">
   <a class="tool-pill" href="https://github.com/marsggbo/markdown2anything">
     <b>markdown2anything <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>VS Code · Markdown → WeChat / Zhihu / Xiaohongshu / PPT</span>
-  </a>
-  <a class="tool-pill" href="https://github.com/marsggbo/MyPaperTrend">
-    <b>MyPaperTrend <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>Chrome · Track Google Scholar citation trends</span>
-  </a>
-  <a class="tool-pill" href="https://github.com/marsggbo/BatteryGate">
-    <b>BatteryGate <i class="fa-brands fa-github fa-xs"></i></b>
-    <span>macOS · Menu-bar charge-limit control</span>
+    <span>VS Code & Desktop · Markdown → WeChat / Zhihu / CNBlogs / Xiaohongshu / Twitter / PDF / PPT</span>
   </a>
 </div>
